@@ -1,0 +1,26 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.23.0
+
+# Numerical / scientific stack
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Computer vision (YuNet requires contrib modules)
+opencv-contrib-python-headless>=4.8.0
+
+# Face analysis / ONNXRuntime (CPU)
+onnxruntime>=1.16.0
+insightface>=0.7.3
+
+# Database (PostgreSQL)
+psycopg2-binary>=2.9.9
+
+# S3 Storage
+boto3>=1.34.0
+
+# Data Augmentation
+albumentations>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.1
+tzdata>=2023.3
